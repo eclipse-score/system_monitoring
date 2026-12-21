@@ -8,5 +8,10 @@
     "version": "pr-1",
     "url": "https://eclipse-score.github.io/system_monitoring/pr-1/",
     "name": "pr-1 (b7d1c5b)"
+  },
+  {
+    "version": "pr-5",
+    "url": "https://eclipse-score.github.io/system_monitoring/pr-5/",
+    "name": "pr-5 (7f2bda1)"
   }
 ]
