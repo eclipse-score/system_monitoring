@@ -19,5 +19,7 @@
 
 # Note: last match wins
 
-# Until the System Monitoring feature team is formed, all S-CORE committers can review.
-* @eclipse-score/automotive-score-committers
+# default owners
+# @eclipse-score/community-process
+# interim solution:
+* @pahmann @masc2023 @aschemmel-tech @PandaeDo @RolandJentschETAS
